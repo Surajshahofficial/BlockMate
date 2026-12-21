@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_plugin_manifest_file>
+    <SdkVersion major="1" minor="10" release="0" />
+    <Plugin name="BlockMate">
+        <Value title="BlockMate" />
+        <Value version="1.0.0" />
+        <Value description="Minimal, native multi-provider AI coding assistant for Code::Blocks" />
+        <Value author="BlockMate" />
+        <Value authorEmail="" />
+        <Value authorWebsite="" />
+        <Value thanksTo="" />
+        <Value license="Proprietary" />
+    </Plugin>
+</CodeBlocks_plugin_manifest_file>
