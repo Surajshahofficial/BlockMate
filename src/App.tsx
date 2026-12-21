@@ -938,6 +938,14 @@ export default function App() {
             >
               GitHub
             </a>
+            <a
+              href={SOCIAL_LINKS.productHunt}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#111317]"
+            >
+              Product Hunt
+            </a>
             <button onClick={() => go('releases')} className="hover:text-[#111317]">
               Releases
             </button>

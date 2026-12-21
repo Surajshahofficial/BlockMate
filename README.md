@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="public/assets/cube-logo.jpg" alt="BlockMate Logo" width="72" />
+<img src="docs/images/blockmate-wordmark.png" alt="BlockMate Logo" width="320" />
 
 # BlockMate — Native C++ AI Coding Assistant for Code::Blocks
 
@@ -10,10 +10,11 @@
 [![GitHub Forks](https://img.shields.io/github/forks/Surajshahofficial/BlockMate?style=for-the-badge&logo=github&color=3b82f6)](https://github.com/Surajshahofficial/BlockMate/network/members)
 [![GitHub Issues](https://img.shields.io/github/issues/Surajshahofficial/BlockMate?style=for-the-badge&color=eab308)](https://github.com/Surajshahofficial/BlockMate/issues)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
+[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-BlockMate-DA552F?style=for-the-badge&logo=producthunt)](https://www.producthunt.com/products/blockmate)
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=cplusplus)](plugin-cpp/)
 [![Platform](https://img.shields.io/badge/Windows-64--bit-0078D6?style=for-the-badge&logo=windows)](plugin-cpp/INSTALLATION.md)
 
-🌐 **Website:** [https://blockmate-ide.web.app/](https://blockmate-ide.web.app/) · 📖 **[Installation Guide](plugin-cpp/INSTALLATION.md)** · 📜 **[Changelog](CHANGELOG.md)** · 🤝 **[Contributing](CONTRIBUTING.md)** · 📄 **[MIT License](LICENSE)**
+🌐 **Website:** [https://blockmate-ide.web.app/](https://blockmate-ide.web.app/) · 🚀 **[Product Hunt](https://www.producthunt.com/products/blockmate)** · 📖 **[Installation Guide](plugin-cpp/INSTALLATION.md)** · 📜 **[Changelog](CHANGELOG.md)** · 🤝 **[Contributing](CONTRIBUTING.md)** · 📄 **[MIT License](LICENSE)**
 
 > ⭐ **If BlockMate helps you in your C/C++ coding or studies, please consider starring the repository!**
 

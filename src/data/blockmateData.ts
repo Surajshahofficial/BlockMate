@@ -33,6 +33,7 @@ export const SOCIAL_LINKS = {
   codeblocksOfficial: 'https://www.codeblocks.org/',
   github: 'https://github.com/Surajshahofficial/BlockMate',
   githubLicense: 'https://github.com/Surajshahofficial/BlockMate/blob/main/LICENSE',
+  productHunt: 'https://www.producthunt.com/products/blockmate',
 };
 
 export const SCREENSHOTS: ScreenshotItem[] = [
