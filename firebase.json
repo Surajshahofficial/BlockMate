@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "blockmate-ide",
     "public": "dist",
     "ignore": [
       "firebase.json",

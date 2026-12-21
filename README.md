@@ -13,7 +13,7 @@
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=cplusplus)](plugin-cpp/)
 [![Platform](https://img.shields.io/badge/Windows-64--bit-0078D6?style=for-the-badge&logo=windows)](plugin-cpp/INSTALLATION.md)
 
-🌐 **Website:** [https://blockmate.web.app/](https://blockmate.web.app/) · 📖 **[Installation Guide](plugin-cpp/INSTALLATION.md)** · 🤝 **[Contributing](CONTRIBUTING.md)** · 📄 **[MIT License](LICENSE)**
+🌐 **Website:** [https://blockmate-ide.web.app/](https://blockmate-ide.web.app/) · 📖 **[Installation Guide](plugin-cpp/INSTALLATION.md)** · 🤝 **[Contributing](CONTRIBUTING.md)** · 📄 **[MIT License](LICENSE)**
 
 > ⭐ **If BlockMate helps you in your C/C++ coding or studies, please consider starring the repository!**
 
@@ -102,7 +102,7 @@ Code::Blocks is loved by C/C++ developers and students because it starts fast an
 
 ### Option A: Install Pre-Built Plugin (`.cbplugin`)
 1. Download **Code::Blocks 25.03 (64-bit Windows)** from [codeblocks.org](https://www.codeblocks.org/).
-2. Grab `BlockMate.cbplugin` from [blockmate.web.app](https://blockmate.web.app/) (or build from `plugin-cpp/`).
+2. Grab `BlockMate.cbplugin` from [blockmate-ide.web.app](https://blockmate-ide.web.app/) (or build from `plugin-cpp/`).
 3. In Code::Blocks, open **Plugins → Manage plugins... → Install new** and select `BlockMate.cbplugin`.
 4. Restart Code::Blocks and open **Tools → BlockMate** (or press `Ctrl+Shift+Space`).
 5. Add a free API key (Gemini, Groq, Cerebras, OpenRouter, Hugging Face) or enable **Local Ollama** in **Settings → Providers & Auth**.
