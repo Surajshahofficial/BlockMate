@@ -13,7 +13,7 @@
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=cplusplus)](plugin-cpp/)
 [![Platform](https://img.shields.io/badge/Windows-64--bit-0078D6?style=for-the-badge&logo=windows)](plugin-cpp/INSTALLATION.md)
 
-🌐 **Website:** [https://blockmate-ide.web.app/](https://blockmate-ide.web.app/) · 📖 **[Installation Guide](plugin-cpp/INSTALLATION.md)** · 🤝 **[Contributing](CONTRIBUTING.md)** · 📄 **[MIT License](LICENSE)**
+🌐 **Website:** [https://blockmate-ide.web.app/](https://blockmate-ide.web.app/) · 📖 **[Installation Guide](plugin-cpp/INSTALLATION.md)** · 📜 **[Changelog](CHANGELOG.md)** · 🤝 **[Contributing](CONTRIBUTING.md)** · 📄 **[MIT License](LICENSE)**
 
 > ⭐ **If BlockMate helps you in your C/C++ coding or studies, please consider starring the repository!**
 
