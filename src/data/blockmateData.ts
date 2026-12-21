@@ -31,6 +31,8 @@ export const SOCIAL_LINKS = {
   xCodePost: 'https://x.com/SurajShah2005/status/2132892187419709916',
   buyMeACoffee: 'https://www.buymeacoffee.com/surajshahofficial07',
   codeblocksOfficial: 'https://www.codeblocks.org/',
+  github: 'https://github.com/Surajshahofficial/BlockMate',
+  githubLicense: 'https://github.com/Surajshahofficial/BlockMate/blob/main/LICENSE',
 };
 
 export const SCREENSHOTS: ScreenshotItem[] = [

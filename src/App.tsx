@@ -47,7 +47,7 @@ export default function App() {
       releases: 'Release Notes & Versions — BlockMate for Code::Blocks',
       blogs: 'Blogs & Student C/C++ Guides — BlockMate for Code::Blocks',
       resources: 'Resources, Setup & Shortcuts — BlockMate for Code::Blocks',
-      pricing: 'Pricing & Licensing — BlockMate for Code::Blocks',
+      pricing: 'Open Source & MIT License — BlockMate for Code::Blocks',
       download: 'Secure Download — BlockMate.cbplugin for Code::Blocks 25.03',
     };
     document.title = titles[page];
@@ -171,6 +171,15 @@ export default function App() {
                         <BookOpen className="h-4 w-4" />
                         Resources
                       </button>
+                      <a
+                        href={SOCIAL_LINKS.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 rounded-full border border-black/10 bg-white px-5 py-3 text-[15px] font-medium text-[#111317] transition hover:bg-[#f8f9fa]"
+                      >
+                        <ExternalLink className="h-4 w-4" />
+                        GitHub (MIT)
+                      </a>
                     </motion.div>
                   </div>
 
@@ -747,37 +756,37 @@ export default function App() {
             <section className="mx-auto max-w-6xl px-5 py-16">
               <div className="mx-auto max-w-2xl text-center">
                 <span className="text-xs font-semibold uppercase tracking-wider text-[#5f6368]">
-                  Plans &amp; Licensing
+                  100% Open Source &amp; MIT Licensed
                 </span>
                 <h1 className="mt-2 text-4xl font-semibold tracking-tight text-[#111317]">
-                  Start Free with Your Own API Keys
+                  Free Forever. Completely Open Source.
                 </h1>
                 <p className="mt-3 text-[15.5px] text-[#5f6368]">
-                  Use BlockMate Free right now, or stay tuned for our Pro License and Custom Lab editions.
+                  BlockMate is open-source software under the MIT License. Use the pre-built plugin, inspect every line of C++ source code, or build and customize it for your own workflow.
                 </p>
               </div>
 
               <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
-                {/* Free Tier */}
+                {/* Free Open Source Plugin */}
                 <div className="flex flex-col justify-between rounded-2xl border border-black/[0.08] bg-white p-7 shadow-sm">
                   <div>
                     <div className="flex items-center justify-between">
-                      <h3 className="text-lg font-semibold text-[#111317]">Free (BYOK)</h3>
+                      <h3 className="text-lg font-semibold text-[#111317]">Open Source (BYOK)</h3>
                       <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-medium text-emerald-700">
-                        Available Now
+                        MIT License
                       </span>
                     </div>
                     <div className="mt-3 text-3xl font-semibold text-[#111317]">$0</div>
                     <p className="mt-2 text-sm text-[#5f6368]">
-                      Bring your own API keys (Gemini, Groq, Cerebras, OpenRouter, Hugging Face) or connect your own Ollama.
+                      Bring your own free-tier API keys (Gemini, Groq, Cerebras, OpenRouter, Hugging Face) or run 100% offline with Ollama.
                     </p>
                     <ul className="mt-6 space-y-2.5 text-sm text-[#3c4043]">
                       {[
-                        'Use your own free or paid API keys',
-                        'Native Code::Blocks 25.03 plugin',
+                        'Full native C++17 plugin for Code::Blocks 25.03',
                         'Editable syntax-highlighted Answer Panel',
                         '1-click Insert at Cursor & Ctrl+Z undo',
                         'Windows Credential Manager token security',
+                        'Zero telemetry & opt-in code context',
                       ].map((ft) => (
                         <li key={ft} className="flex items-start gap-2">
                           <Check className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
@@ -792,32 +801,31 @@ export default function App() {
                     className="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#111317] px-5 py-2.5 text-sm font-medium text-white transition hover:bg-[#2a2e37]"
                   >
                     <Download className="h-4 w-4" />
-                    Download with Access Code
+                    Download Plugin
                   </button>
                 </div>
 
-                {/* Pro License — Coming Soon */}
+                {/* Build & Contribute on GitHub */}
                 <div className="flex flex-col justify-between rounded-2xl border border-[#111317] bg-[#111317] p-7 text-white shadow-lg">
                   <div>
                     <div className="flex items-center justify-between">
-                      <h3 className="text-lg font-semibold">Pro License</h3>
-                      <span className="inline-flex items-center gap-1 rounded-full bg-amber-400/20 px-2.5 py-0.5 text-xs font-medium text-amber-300">
+                      <h3 className="text-lg font-semibold">Source &amp; Contributors</h3>
+                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-400/20 px-2.5 py-0.5 text-xs font-medium text-emerald-300">
                         <Sparkles className="h-3 w-3" />
-                        Coming Soon
+                        GitHub Repo
                       </span>
                     </div>
-                    <div className="mt-3 text-3xl font-semibold">Coming Soon</div>
+                    <div className="mt-3 text-3xl font-semibold">Open Source</div>
                     <p className="mt-2 text-sm text-white/75">
-                      Zero API-key setup with built-in AI models, offline local execution without internet, and smart compiler error auto-fix.
+                      Inspect the native C++ wxWidgets/Scintilla codebase, compile with CMake + Ninja, and contribute features or providers.
                     </p>
                     <ul className="mt-6 space-y-2.5 text-sm">
                       {[
-                        'Built-in pre-configured AI models (no API key needed)',
-                        '100% offline local AI run without internet',
-                        '1-click GCC Build-message error auto-fix',
-                        'Multi-file (.h + .cpp) project context',
-                        'DSA & exam viva dry-run mode',
-                        'Code::Blocks 25.03 & 20.03 support',
+                        'Full C++17 source in plugin-cpp/',
+                        'CMake + MinGW-w64 GCC 14.2.0 build scripts',
+                        'React + TypeScript + Vite website source',
+                        'MIT License — fork, modify & redistribute freely',
+                        'Clear CONTRIBUTING.md & INSTALLATION.md',
                       ].map((ft) => (
                         <li key={ft} className="flex items-start gap-2">
                           <Check className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
@@ -828,35 +836,35 @@ export default function App() {
                   </div>
 
                   <a
-                    href={SOCIAL_LINKS.xProfile}
+                    href={SOCIAL_LINKS.github}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-medium text-[#111317] transition hover:bg-white/90"
                   >
-                    Follow @SurajShah2005 for Launch
+                    Star &amp; Fork on GitHub
+                    <ExternalLink className="h-4 w-4" />
                   </a>
                 </div>
 
-                {/* Custom / Lab — Coming Soon */}
+                {/* Campus & Offline Labs */}
                 <div className="flex flex-col justify-between rounded-2xl border border-black/[0.08] bg-[#fafbfc] p-7">
                   <div>
                     <div className="flex items-center justify-between">
-                      <h3 className="text-lg font-semibold text-[#111317]">Custom / Campus</h3>
+                      <h3 className="text-lg font-semibold text-[#111317]">Campus &amp; Offline Labs</h3>
                       <span className="rounded-full bg-[#e9ecef] px-2.5 py-0.5 text-xs font-medium text-[#4a5058]">
-                        Coming Soon
+                        Self-Hosted
                       </span>
                     </div>
-                    <div className="mt-3 text-3xl font-semibold text-[#111317]">Coming Soon</div>
+                    <div className="mt-3 text-3xl font-semibold text-[#111317]">Free</div>
                     <p className="mt-2 text-sm text-[#5f6368]">
-                      Tailored for universities, C/C++ coding bootcamps, and enterprise labs.
+                      Deploy across university C/C++ labs and bootcamps with zero external internet dependency.
                     </p>
                     <ul className="mt-6 space-y-2.5 text-sm text-[#3c4043]">
                       {[
-                        'Offline campus lab installer (no internet required)',
-                        'Bulk multi-seat lab licensing & deployment',
-                        'Custom internal LLM / private server endpoints',
-                        'Custom prompt templates & syllabus alignment',
-                        'Dedicated onboarding & priority support',
+                        '100% offline local AI via Ollama (127.0.0.1)',
+                        'Custom OpenAI-compatible lab server endpoints',
+                        'Zero per-seat fees or proprietary licensing',
+                        'Full source auditability for campus IT',
                       ].map((ft) => (
                         <li key={ft} className="flex items-start gap-2">
                           <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#111317]" />
@@ -867,12 +875,12 @@ export default function App() {
                   </div>
 
                   <a
-                    href={SOCIAL_LINKS.linkedin}
+                    href={SOCIAL_LINKS.githubLicense}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full border border-black/15 bg-white px-5 py-2.5 text-sm font-medium text-[#111317] transition hover:bg-[#f1f3f5]"
                   >
-                    Contact on LinkedIn
+                    View MIT License
                   </a>
                 </div>
               </div>
@@ -921,6 +929,14 @@ export default function App() {
             >
               <Coffee className="h-3.5 w-3.5" />
               Buy me a coffee
+            </a>
+            <a
+              href={SOCIAL_LINKS.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#111317]"
+            >
+              GitHub
             </a>
             <button onClick={() => go('releases')} className="hover:text-[#111317]">
               Releases

@@ -22,7 +22,7 @@ const NAV_LINKS: { id: PageRoute; label: string }[] = [
   { id: 'releases', label: 'Release Notes' },
   { id: 'blogs', label: 'Blogs' },
   { id: 'resources', label: 'Resources' },
-  { id: 'pricing', label: 'Pricing' },
+  { id: 'pricing', label: 'Open Source' },
 ];
 
 export function Navbar({ currentPage, onNavigate, onOpenDownload }: NavbarProps) {

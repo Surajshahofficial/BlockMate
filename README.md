@@ -1,30 +1,72 @@
+<div align="center">
+
+<img src="public/assets/cube-logo.jpg" alt="BlockMate Logo" width="72" />
+
 # BlockMate — Native C++ AI Coding Assistant for Code::Blocks
 
-**BlockMate** is a lightweight, native C++ AI coding assistant plugin for **Code::Blocks 25.03** (Windows 64-bit), built directly with **C++17**, **wxWidgets 3.2**, **Scintilla**, and **WinHTTP** — zero Electron, zero web wrappers, zero editor lag.
+**Native AI inside Code::Blocks. Zero Electron. Zero Bloat.**
 
-🌐 **Live Website:** [https://blockmate.surajshahofficial07.workers.dev/](https://blockmate.surajshahofficial07.workers.dev/)  
-👤 **Author:** [Suraj Shah](https://www.linkedin.com/in/surajshahofficial07/) ([X / @SurajShah2005](https://x.com/SurajShah2005))
+[![GitHub Stars](https://img.shields.io/github/stars/Surajshahofficial/BlockMate?style=for-the-badge&logo=github&color=111317)](https://github.com/Surajshahofficial/BlockMate/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/Surajshahofficial/BlockMate?style=for-the-badge&logo=github&color=3b82f6)](https://github.com/Surajshahofficial/BlockMate/network/members)
+[![GitHub Issues](https://img.shields.io/github/issues/Surajshahofficial/BlockMate?style=for-the-badge&color=eab308)](https://github.com/Surajshahofficial/BlockMate/issues)
+[![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
+[![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=cplusplus)](plugin-cpp/)
+[![Platform](https://img.shields.io/badge/Windows-64--bit-0078D6?style=for-the-badge&logo=windows)](plugin-cpp/INSTALLATION.md)
+
+🌐 **Website:** [https://blockmate.web.app/](https://blockmate.web.app/) · 📖 **[Installation Guide](plugin-cpp/INSTALLATION.md)** · 🤝 **[Contributing](CONTRIBUTING.md)** · 📄 **[MIT License](LICENSE)**
+
+> ⭐ **If BlockMate helps you in your C/C++ coding or studies, please consider starring the repository!**
+
+</div>
 
 ---
 
-## Why BlockMate?
+## Overview
+
+**BlockMate** is a 100% open-source, lightweight, native C++17 plugin for **Code::Blocks 25.03** (Windows 10/11 64-bit), built directly with **wxWidgets 3.2**, **Scintilla**, and **WinHTTP**.
 
 Code::Blocks is loved by C/C++ developers and students because it starts fast and uses minimal RAM. BlockMate follows the exact same philosophy:
-- **100% Native C++ Plugin:** Runs inside `codeblocks.exe` using native wxWidgets docking (`CodeBlocksDockEvent`) and asynchronous WinHTTP background worker threads so the editor never freezes.
-- **No Lock-In (BYOK + Offline):** Bring your own free-tier API keys (Google Gemini, Groq, Cerebras, OpenRouter, Hugging Face) or run **100% offline** with **Local Ollama**.
-- **OS-Level Security:** API keys are stored in **Windows Credential Manager** (`CredWriteW` / `CredReadW`) — never in plain-text config files or logs. Surrounding code context is **opt-in only**.
+- **Native IDE Integration:** Docks directly inside `codeblocks.exe` via `CodeBlocksDockEvent` with asynchronous WinHTTP worker threads so the editor never freezes.
+- **100% Free & Open Source (MIT):** Bring your own free-tier API keys (**Google Gemini**, **Groq**, **Cerebras**, **OpenRouter**, **Hugging Face**) or run **100% offline** with **Local Ollama**.
+- **OS-Level Security & Privacy:** API keys are stored in **Windows Credential Manager** (`CredWriteW` / `CredReadW`) — never in plain-text config files or logs. Surrounding code context is **opt-in only**.
 
 ---
 
-## Screenshots
+## Website & UI Showcase
 
-| Native Docked Panel in Code::Blocks 25.03 | Syntax-Highlighted C++ Output |
+### Official Website UI
+| Landing & Interactive IDE Demo | Resources & Setup Guide |
 | :---: | :---: |
-| ![Native Docked Panel](public/assets/ss-docked.png) | ![C++ Code Generation](public/assets/ss-bst-output.png) |
+| ![BlockMate Website Hero](docs/images/web-hero.jpg) | ![BlockMate Resources & Setup](docs/images/web-resources.png) |
 
-| One-Click Insert at Cursor (`Ctrl+Z` Safe) | Multi-Provider Model Manager |
+### Code::Blocks Plugin UI & Workflow
+
+| Native Docked Panel in Code::Blocks 25.03 | Syntax-Highlighted C++ Code Generation |
 | :---: | :---: |
-| ![One-Click Insert](public/assets/ss-inserted.jpg) | ![Model Manager](public/assets/ss-model-manager.png) |
+| ![Native Docked Panel](docs/images/ui-docked-modal.jpg) | ![Syntax-Highlighted C++ Output](docs/images/ui-bst-modal.jpg) |
+
+| One-Click Insert at Cursor (`Ctrl+Z` Safe) | Providers & OS-Secure Token Storage |
+| :---: | :---: |
+| ![One-Click Insert at Cursor](docs/images/ui-insert-modal.jpg) | ![Providers & Settings](docs/images/ui-settings-modal.jpg) |
+
+<details>
+<summary>📸 View All Raw IDE Screenshots (11 Captures)</summary>
+
+| Feature | Preview |
+| :--- | :---: |
+| **Docked Panel** | ![Docked](public/assets/ss-docked.png) |
+| **BST Generation** | ![BST Output](public/assets/ss-bst-output.png) |
+| **One-Click Insert** | ![Inserted](public/assets/ss-inserted.jpg) |
+| **Assistant Panel** | ![Panel](public/assets/ss-panel.png) |
+| **Action Bar** | ![Actions](public/assets/ss-actions.png) |
+| **Tools Menu** | ![Menu](public/assets/ss-menu.png) |
+| **Shortcuts Submenu** | ![Submenu](public/assets/ss-submenu.png) |
+| **Providers & Auth** | ![Auth](public/assets/ss-settings-auth.png) |
+| **Model Manager** | ![Model Manager](public/assets/ss-model-manager.png) |
+| **Behavior & Privacy** | ![Behavior](public/assets/ss-behavior.png) |
+| **Query History** | ![History](public/assets/ss-history.png) |
+
+</details>
 
 ---
 
@@ -37,11 +79,11 @@ Code::Blocks is loved by C/C++ developers and students because it starts fast an
 - **Built-In Query History:** Browse past prompts, generated answers, latency, and provider/model metadata, and reopen any previous answer in one click.
 - **Multi-Provider AI Engine:**
   - **Google Gemini** (AI Studio Free Tier)
-  - **Groq API**
-  - **Cerebras API**
-  - **OpenRouter** (Free-tier & custom models)
+  - **Groq API** (Free Tier)
+  - **Cerebras API** (Free Tier)
+  - **OpenRouter** (Free-tier `:free` & custom models)
   - **Hugging Face Inference Providers** (`https://router.huggingface.co/v1`)
-  - **Local Ollama** (`http://127.0.0.1:11434`)
+  - **Local Ollama** (`http://127.0.0.1:11434` — 100% offline)
   - **Custom OpenAI-Compatible** endpoints
 
 ---
@@ -50,41 +92,22 @@ Code::Blocks is loved by C/C++ developers and students because it starts fast an
 
 | Shortcut | Action |
 | :--- | :--- |
-| `Ctrl+Shift+Space` | Open BlockMate Panel |
-| `Ctrl+Shift+Enter` | Analyze selection or `// BLOCKMATE:` marker |
-| `Ctrl+Shift+I` | Show Answer Panel |
+| `Ctrl + Shift + Space` | Open BlockMate Panel |
+| `Ctrl + Shift + Enter` | Analyze selection or `// BLOCKMATE:` marker |
+| `Ctrl + Shift + I` | Show Answer Panel |
 
 ---
 
-## Repository Structure
+## Installation Guide
 
-```text
-BlockMate/
-├── plugin-cpp/                 # Native C++17 Code::Blocks plugin source
-│   ├── plugin/                 # cbPlugin entry point & manifest
-│   ├── core/                   # AIEngine, TaskManager, QuestionDetector, ContextAnalyzer, ResponseParser, JSON
-│   ├── providers/              # WinHTTP client, OpenAI-compatible provider, Ollama provider
-│   ├── editor/                 # Scintilla / cbEditor integration (cursor insert, replace, undo)
-│   ├── storage/                # SecretStore (Windows Credential Manager), SettingsManager, HistoryManager
-│   ├── ui/                     # AnswerPanel, SettingsPanel, HistoryPanel, StatusManager
-│   ├── tests/                  # Unit & live-API integration tests
-│   ├── CMakeLists.txt          # CMake build configuration (MinGW-w64 GCC 14.2.0 + wxWidgets 3.2)
-│   └── INSTALLATION.md         # Detailed plugin build & installation guide
-├── src/                        # Official BlockMate website (React, TypeScript, Tailwind CSS, Vite)
-│   ├── components/             # Interactive IDE demo, screenshot showcase, download modal
-│   └── data/                   # Releases, screenshots, tutorials, FAQs
-├── public/                     # Static assets & IDE screenshots
-├── index.html
-├── package.json
-└── vite.config.ts
-```
+### Option A: Install Pre-Built Plugin (`.cbplugin`)
+1. Download **Code::Blocks 25.03 (64-bit Windows)** from [codeblocks.org](https://www.codeblocks.org/).
+2. Grab `BlockMate.cbplugin` from [blockmate.web.app](https://blockmate.web.app/) (or build from `plugin-cpp/`).
+3. In Code::Blocks, open **Plugins → Manage plugins... → Install new** and select `BlockMate.cbplugin`.
+4. Restart Code::Blocks and open **Tools → BlockMate** (or press `Ctrl+Shift+Space`).
+5. Add a free API key (Gemini, Groq, Cerebras, OpenRouter, Hugging Face) or enable **Local Ollama** in **Settings → Providers & Auth**.
 
----
-
-## Building from Source
-
-### 1. Native C++ Plugin (`plugin-cpp/`)
-
+### Option B: Build C++ Plugin from Source (`plugin-cpp/`)
 **Requirements:** Windows 10/11 (64-bit), Code::Blocks 25.03 (SDK 2.25.0), MinGW-w64 GCC 14.2.0 (UCRT x86_64), wxWidgets 3.2.6, CMake 3.20+, Ninja.
 
 ```powershell
@@ -97,19 +120,66 @@ cmake -G Ninja -S plugin-cpp -B plugin-cpp/build `
 cmake --build plugin-cpp/build
 ```
 
-See [plugin-cpp/INSTALLATION.md](plugin-cpp/INSTALLATION.md) for full installation and troubleshooting steps.
+See [plugin-cpp/INSTALLATION.md](plugin-cpp/INSTALLATION.md) for troubleshooting and manual DLL installation.
 
-### 2. Website Frontend (Root)
-
+### Option C: Run the Website Locally (`src/`)
 ```bash
 npm install
-npm run dev       # Start local dev server
-npm run build     # Build production bundle
+npm run dev       # Start Vite dev server
+npm run build     # Build production bundle to dist/
 ```
 
 ---
 
-## Release History
+## Repository Structure
 
-- **v1.0.0** (December 2026) — Official BlockMate release for Code::Blocks 25.03 (64-bit Windows) with multi-provider support, local Ollama mode, Windows Credential Manager security, editable syntax-highlighted Answer Panel, and Query History.
-- **v0.9.0-beta** — Initial prototype (NOVA AI) with asynchronous WinHTTP worker engine and `// BLOCKMATE:` / `// NOVA:` marker detection.
+```text
+BlockMate/
+├── docs/images/                # Website & modal UI screenshots for documentation
+├── plugin-cpp/                 # Native C++17 Code::Blocks plugin source
+│   ├── plugin/                 # cbPlugin entry point & manifest
+│   ├── core/                   # AIEngine, TaskManager, QuestionDetector, ContextAnalyzer, ResponseParser, JSON
+│   ├── providers/              # WinHTTP client, OpenAI-compatible provider, Ollama provider
+│   ├── editor/                 # Scintilla / cbEditor integration (cursor insert, replace, undo)
+│   ├── storage/                # SecretStore (Windows Credential Manager), SettingsManager, HistoryManager
+│   ├── ui/                     # AnswerPanel, SettingsPanel, HistoryPanel, StatusManager
+│   ├── tests/                  # Unit & live-API integration tests
+│   ├── CMakeLists.txt          # CMake build configuration
+│   └── INSTALLATION.md         # Detailed plugin build & installation guide
+├── src/                        # Official BlockMate website (React, TypeScript, Tailwind CSS, Vite)
+│   ├── components/             # Interactive IDE demo, screenshot showcase, download modal
+│   └── data/                   # Releases, screenshots, tutorials, FAQs
+├── public/assets/              # Logos & raw Code::Blocks IDE screenshots
+├── CONTRIBUTING.md             # Contribution guidelines
+├── LICENSE                     # MIT License
+├── index.html
+├── package.json
+└── vite.config.ts
+```
+
+---
+
+## Contributing
+
+Contributions are warmly welcomed! Whether it's fixing a C++ bug, adding a new AI provider, improving the Code::Blocks UI, or enhancing the website:
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feat/amazing-feature`)
+3. Commit your changes (`git commit -m "Add amazing feature"`)
+4. Push to your branch (`git push origin feat/amazing-feature`)
+5. Open a Pull Request
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) for full development setup and PR guidelines.
+
+---
+
+## License
+
+This project is completely open source under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+
+---
+
+<div align="center">
+  Built with C++, wxWidgets, Scintilla, and React by <a href="https://www.linkedin.com/in/surajshahofficial07/">Suraj Shah</a>.
+  <br />
+  <a href="https://github.com/Surajshahofficial/BlockMate">⭐ Star this repo on GitHub</a>
+</div>
